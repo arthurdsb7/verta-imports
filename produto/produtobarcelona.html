@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisa Barcelona - Verta Imports</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styleproduto.css">
+    <link rel="stylesheet" href="../styleheader.css">
+    <link rel="stylesheet" href="../footer.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+    <div class="header-container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../logo/vertaaa.png" alt="Logo da Empresa">
+            </a>
+        </div>
+
+        <!-- MENU -->
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../sobre.html">Sobre</a></li>
+               <li><a href="../novidades.html">Novidades</a></li>
+                <li><a href="../contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+    <!-- CONTEÚDO -->
+    <main class="produto-container">
+
+        <!-- GALERIA DE IMAGENS -->
+        <div class="produto-imagens">
+            <img id="imagem-principal" src="../img/camisa_barcelona_home_2024_25_vinho_5107_1_d341e920ec46adf8221fdfc56de512dc.webp" alt="Camisa Real Madrid 24/25">
+
+            <div class="miniaturas">
+                <img src="../img/camisa_barcelona_home_2024_25_vinho_5107_1_d341e920ec46adf8221fdfc56de512dc.webp" onclick="trocarImagem(this.src)">
+                <img src="../img/barcelona2.webp" onclick="trocarImagem(this.src)">
+                
+            </div>
+        </div>
+
+        <!-- INFORMAÇÕES DO PRODUTO -->
+        <div class="produto-info">
+            <h1>Camisa Barcelona</h1>
+            <p class="preco">R$ 149,90</p>
+            <p class="descricao">
+                Vibre com cada lance do seu time favorito vestindo a camiseta do Barcelona. Feita com tecido leve e respirável, ela oferece conforto o dia todo, seja no estádio, na rua ou em casa. Com as cores tradicionais do clube e detalhes que destacam sua identidade única, é a escolha perfeita para torcedores que vivem a paixão pelo futebol de verdade.
+            </p>
+
+            <p class="aviso-compra">
+                ⚠️ *A compra será concluída diretamente pela Shopee.*
+            </p>
+
+            <a href="https://shopee.com.br/Camisa-Barcelona-Listrada-10-Yamal-i.1337527569.22494540431?extraParams=%7B%22display_model_id%22%3A199180677635%2C%22model_selection_logic%22%3A3%7D&sp_atk=ddf02239-f3c0-4f48-80fa-6c5d7fc80a90&xptdk=ddf02239-f3c0-4f48-80fa-6c5d7fc80a90" target="_blank" class="comprar-shopee">
+                Comprar na Shopee
+            </a>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    <div class="footer-container">
+        <!-- Coluna da Logo -->
+        <div class="logo">
+    <a href="../index.html">
+        <img src="../logo/vertaaa.png" alt="Logo da Empresa">
+    </a>
+</div>
+
+        <!-- Coluna de Contato -->
+        <div class="footer-section">
+            <h3>Contato</h3>
+            <p>Email: 
+    <a href="mailto:contato@vertaimports.com.br">contato@vertaimports.com.br</a>
+</p>
+
+               Celular: (61) 99436-4158</p>
+        </div>
+
+        <!-- Coluna Redes Sociais -->
+        <div class="footer-section">
+            <h3>Redes Sociais</h3>
+            <p>
+    
+    <a href="https://www.instagram.com/verta.br?igsh=OWJ0eW1pbXFzeWhs" target="_blank">Instagram</a>
+    |
+ 
+    <a href="https://wa.me/5561994364158" target="_blank">WhatsApp</a>
+</p>
+
+        </div>
+    </div>
+
+    <p class="footer-copy">© 2025 UCB - Universidade Católica de Brasília. Todos os direitos reservados.<br><br>
+         Desenvolvido por Arthur de Souza e Davi Araujo. </p>
+</footer>
+
+    <!-- JS para troca de imagens -->
+    <script>
+        function trocarImagem(src) {
+            document.getElementById("imagem-principal").src = src;
+        }
+    </script>
+
+</body>
+
+</html>

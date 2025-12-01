@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisa Brasil - Verta Imports</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styleproduto.css">
+    <link rel="stylesheet" href="../styleheader.css">
+    <link rel="stylesheet" href="../footer.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+    <div class="header-container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../logo/vertaaa.png" alt="Logo da Empresa">
+            </a>
+        </div>
+
+        <!-- MENU -->
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../sobre.html">Sobre</a></li>
+               <li><a href="../novidades.html">Novidades</a></li>
+                <li><a href="../contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+    <!-- CONTEÚDO -->
+    <main class="produto-container">
+
+        <!-- GALERIA DE IMAGENS -->
+        <div class="produto-imagens">
+            <img id="imagem-principal" src="https://down-br.img.susercontent.com/file/sg-11134201-7rdx2-m0j4uavzqpdqbe.webp" alt="Camisa Real Madrid 24/25">
+
+            <div class="miniaturas">
+                <img src="https://down-br.img.susercontent.com/file/sg-11134201-7rdx2-m0j4uavzqpdqbe.webp" onclick="trocarImagem(this.src)">
+                <img src="https://down-br.img.susercontent.com/file/sg-11134201-7rdx2-m0j4uavzqpdqbe.webp" onclick="trocarImagem(this.src)">
+                <img src="https://down-br.img.susercontent.com/file/sg-11134201-7rdx2-m0j4uavzqpdqbe.webp" onclick="trocarImagem(this.src)">
+            </div>
+        </div>
+
+        <!-- INFORMAÇÕES DO PRODUTO -->
+        <div class="produto-info">
+            <h1>Camisa São Paulo </h1>
+            <p class="preco">R$ 83,90</p>
+            <p class="descricao">
+               Mostre sua paixão pelo Tricolor com esta camisa de alta qualidade, desenvolvida com tecido leve, confortável e de excelente durabilidade. O design clássico combina tradição e modernidade, trazendo as cores marcantes do São Paulo e acabamento premium. Ideal para torcer, usar no dia a dia ou colecionar.
+            </p>
+
+            <p class="aviso-compra">
+                ⚠️ *A compra será concluída diretamente pela Shopee.*
+            </p>
+
+            <a href="https://shopee.com.br/Camisa-S%C3%A3o-Paulo-Stencil-Branca-i.1337527569.23793331082?extraParams=%7B%22display_model_id%22%3A228772953543%2C%22model_selection_logic%22%3A3%7D&sp_atk=5a9240c7-4850-44fa-9eb2-1670865fb0fd&xptdk=5a9240c7-4850-44fa-9eb2-1670865fb0fd" target="_blank" class="comprar-shopee">
+                Comprar na Shopee
+            </a>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+     <footer class="footer">
+    <div class="footer-container">
+        <!-- Coluna da Logo -->
+        <div class="logo">
+    <a href="../index.html">
+        <img src="../logo/vertaaa.png" alt="Logo da Empresa">
+    </a>
+</div>
+
+        <!-- Coluna de Contato -->
+        <div class="footer-section">
+            <h3>Contato</h3>
+            <p>Email: 
+    <a href="mailto:contato@vertaimports.com.br">contato@vertaimports.com.br</a>
+</p>
+
+               Celular: (61) 99436-4158</p>
+        </div>
+
+        <!-- Coluna Redes Sociais -->
+        <div class="footer-section">
+            <h3>Redes Sociais</h3>
+            <p>
+    
+    <a href="https://www.instagram.com/verta.br?igsh=OWJ0eW1pbXFzeWhs" target="_blank">Instagram</a>
+    |
+ 
+    <a href="https://wa.me/5561994364158" target="_blank">WhatsApp</a>
+</p>
+
+        </div>
+    </div>
+
+    <p class="footer-copy">© 2025 UCB - Universidade Católica de Brasília. Todos os direitos reservados.<br><br>
+         Desenvolvido por Arthur de Souza e Davi Araujo. </p>
+</footer>
+
+    <!-- JS para troca de imagens -->
+    <script>
+        function trocarImagem(src) {
+            document.getElementById("imagem-principal").src = src;
+        }
+    </script>
+
+</body>
+
+</html>

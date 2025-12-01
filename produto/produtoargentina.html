@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisa Argentina - Verta Imports</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styleproduto.css">
+    <link rel="stylesheet" href="../styleheader.css">
+    <link rel="stylesheet" href="../footer.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+    <div class="header-container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../logo/vertaaa.png" alt="Logo da Empresa">
+            </a>
+        </div>
+
+        <!-- MENU -->
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../sobre.html">Sobre</a></li>
+                <li><a href="../novidades.html">Novidades</a></li>
+                <li><a href="../contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+    <!-- CONTEÚDO -->
+    <main class="produto-container">
+
+        <!-- GALERIA DE IMAGENS -->
+        <div class="produto-imagens">
+            <img id="imagem-principal" src="../img/argentina1.webp" alt="Camisa Real Madrid 24/25">
+
+            <div class="miniaturas">
+                <img src="../img/argentina1.webp" onclick="trocarImagem(this.src)">
+                <img src="../img/argentina2.webp" onclick="trocarImagem(this.src)">
+                <img src="../img/argentina3.webp" onclick="trocarImagem(this.src)">
+            </div>
+        </div>
+
+        <!-- INFORMAÇÕES DO PRODUTO -->
+        <div class="produto-info">
+            <h1>Camisa Argentina</h1>
+            <p class="preco">R$ 149,90</p>
+            <p class="descricao">
+                Viva a emoção do futebol sul-americano vestindo a camiseta da Seleção Argentina. Produzida em tecido leve e confortável, garante respirabilidade e liberdade de movimento em qualquer ocasião. Com as tradicionais listras celestes e brancas e detalhes que exaltam a história da Albiceleste, é a escolha ideal para quem carrega orgulho e paixão pelo futebol argentino.
+
+            <p class="aviso-compra">
+                ⚠️ *A compra será concluída diretamente pela Shopee.*
+            </p>
+
+            <a href="https://shopee.com.br/exemplo-real-madrid" target="_blank" class="comprar-shopee">
+                Comprar na Shopee
+            </a>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+        <!-- Coluna da Logo -->
+        <div class="logo">
+    <a href="../index.html">
+        <img src="../logo/vertaaa.png" alt="Logo da Empresa">
+    </a>
+</div>
+
+        <!-- Coluna de Contato -->
+        <div class="footer-section">
+            <h3>Contato</h3>
+            <p>Email: 
+    <a href="mailto:contato@vertaimports.com.br">contato@vertaimports.com.br</a>
+</p>
+
+               Celular: (61) 99436-4158</p>
+        </div>
+
+        <!-- Coluna Redes Sociais -->
+        <div class="footer-section">
+            <h3>Redes Sociais</h3>
+            <p>
+    
+    <a href="https://www.instagram.com/verta.br?igsh=OWJ0eW1pbXFzeWhs" target="_blank">Instagram</a>
+    |
+ 
+    <a href="https://wa.me/5561994364158" target="_blank">WhatsApp</a>
+</p>
+
+        </div>
+    </div>
+
+    <p class="footer-copy">© 2025 UCB - Universidade Católica de Brasília. Todos os direitos reservados.<br><br>
+         Desenvolvido por Arthur de Souza e Davi Araujo. </p>
+</footer>
+    <!-- JS para troca de imagens -->
+    <script>
+        function trocarImagem(src) {
+            document.getElementById("imagem-principal").src = src;
+        }
+    </script>
+
+</body>
+
+</html>
