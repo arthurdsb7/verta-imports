@@ -1,0 +1,107 @@
+/* Fundo geral */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #edebeb);
+    color: #fff;
+}
+
+/* Container do conteúdo */
+.contato-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px;
+}
+
+/* Card principal */
+.contato-card {
+    background-color: #111;
+    padding: 30px 40px;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+/* Título */
+.contato-card h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.descricao {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #888;
+}
+
+/* Botão */
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: #25d366; /* cor do WhatsApp */
+    color: #fff;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #1ebe5c;
+}
+
+/* Informações extras */
+.info-extra {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 15px;
+    color: #ccc;
+}
+
+.info-extra i {
+    color: #25d366; /* cor WhatsApp */
+    margin-right: 5px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .contato-card {
+        padding: 25px;
+    }
+
+    .contato-card h1 {
+        font-size: 24px;
+    }
+}

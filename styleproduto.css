@@ -1,0 +1,135 @@
+/* ======================== GERAL ======================== */
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #000;
+    padding-top: 110px; /* espaço para o header fixo */
+}
+
+/* ======================== CONTAINER PRINCIPAL ======================== */
+
+.produto-container {
+    display: flex;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 50px auto;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+/* ======================== IMAGEM PRINCIPAL ======================== */
+
+.produto-imagens {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#imagem-principal {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* MINIATURAS */
+.miniaturas {
+    display: flex;
+    gap: 10px;
+}
+
+.miniaturas img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+    border: 2px solid transparent;
+}
+
+.miniaturas img:hover {
+    border-color: #000;
+    transform: scale(1.07);
+}
+
+/* ======================== INFO DO PRODUTO ======================== */
+
+.produto-info {
+    max-width: 550px;
+}
+
+.produto-info h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.preco {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.aviso-compra {
+    color: #d9534f;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* BOTÃO SHOPEE */
+.comprar-shopee {
+    display: inline-block;
+    background-color: #ff5722;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.comprar-shopee:hover {
+    background-color: #e64a19;
+}
+
+/* ======================== RESPONSIVIDADE ======================== */
+
+@media (max-width: 900px) {
+    .produto-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .miniaturas {
+        justify-content: center;
+    }
+
+    #imagem-principal {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 500px) {
+    .miniaturas img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .produto-info h1 {
+        font-size: 26px;
+    }
+
+    .preco {
+        font-size: 22px;
+    }
+}

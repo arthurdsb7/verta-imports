@@ -1,0 +1,87 @@
+/* ---------- ESTILO GERAL ---------- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #1d1d1d;
+}
+
+/* ---------- SEÇÃO 1 – MISSÃO ---------- */
+.mission {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+}
+
+.mission-text {
+    width: 50%;
+}
+
+.mission-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.mission-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.mission-img {
+    width: 45%;
+}
+
+.mission-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* ---------- SEÇÃO 2 – HISTÓRIA ---------- */
+.story {
+    padding: 80px 10%;
+    background: #f7f7f7;
+}
+
+.story h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.story-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.story-img {
+    width: 45%;
+}
+
+.story-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.story-text {
+    width: 50%;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .mission, .story-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .mission-text, .mission-img, .story-img, .story-text {
+        width: 100%;
+    }
+
+    .mission img, .story img {
+        margin-top: 20px;
+    }
+}
